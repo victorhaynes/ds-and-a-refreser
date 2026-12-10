@@ -10,7 +10,7 @@
 | [x] | 26 | Remove Duplicates from Sorted Array | Easy | |
 | [x] | 283 | Move Zeroes | Easy | |
 | [x] | 977 | Squares of a Sorted Array | Easy | |
-| [ ] | 167 | Two Sum II | Medium | |
-| [ ] | 11 | Container With Most Water | Medium | |
-| [ ] | 15 | 3Sum | Medium | |
+| [x] | 167 | Two Sum II - Input Array Is Sorted | Medium | |
+| [x] | 11 | Container With Most Water | Medium | |
+| [x] | 15 | 3Sum | Medium | |
 | [ ] | 42 | Trapping Rain Water | Hard | Optional stretch problem |
