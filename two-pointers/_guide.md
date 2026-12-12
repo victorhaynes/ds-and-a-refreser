@@ -1,6 +1,6 @@
 # Two Pointers Checklist
 
-6 / 10 completed
+9 / 10 completed
 
 | Complete | LeetCode | Problem | Difficulty | Notes |
 | --- | ---: | --- | --- | --- |
@@ -9,7 +9,7 @@
 | [x] | 392 | Is Subsequence | Easy | |
 | [x] | 26 | Remove Duplicates from Sorted Array | Easy | |
 | [x] | 283 | Move Zeroes | Easy | |
-| [x] | 977 | Squares of a Sorted Array | Easy | |
+| [x] | 977 | Squares of a Sorted Array | Easy | Needs review: recognize that the largest square is at an endpoint and fill the output from right to left in O(n). |
 | [x] | 167 | Two Sum II - Input Array Is Sorted | Medium | |
 | [x] | 11 | Container With Most Water | Medium | |
 | [x] | 15 | 3Sum | Medium | |
